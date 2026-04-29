@@ -4,9 +4,10 @@ background: linear-gradient(to bottom, #5bf0f0, #db930f);
     margin:0;
     max-height:100vh;
     text-align:center;
-    padding: 0.25rem;
+    padding: 0.10rem;
     font-size:large;
     letter-spacing: 2rem;
+    font-family:"Lavishly Yours", cursive;
 }
 nav {
     background-color: #D4962E;
@@ -18,7 +19,7 @@ nav li {
 ;
     margin:0.25rem;
     font-size: 18px;
-    padding:0.5rem;
+    padding:0.25rem;
 }
 nav a {
     text-decoration: none;
@@ -29,20 +30,25 @@ nav a {
 nav a:hover {
     color: black;
     background-color:#DEB373;
+    border-radius: 15px;
 }
 
 nav ul {
     display: flex;
-    justify-content: center;
+    justify-content: right;
     background-color:#D4962E;
-    padding: 20px;
+    padding: 10px;
     margin:0;
     flex-wrap:wrap;
 }
+
 ul li ul {
     display:none;
     position:absolute;
     background-color:#D4962E;
+}
+ul li ul li {
+    padding:12px;
 }
 ul li:hover>ul,
 ul li:focus-within>ul,
@@ -52,7 +58,27 @@ ul li ul:focus {
     opacity:1;
     display:block;
     border:2px solid #DEB373;
+    border-radius: 15px;
 }
+nav ul li.title {
+    display:flex;
+    justify-content: left;
+    margin-right:20rem;
+    font-family:"Lavishly Yours", cursive;
+    letter-spacing: 0.5rem;
+    font-size: 25px;
+    color:black;
+    background-color: #A1BE7E;
+    border-radius: 15px;
+}
+
+/*header font*/
+.lavishly-yours-regular {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
 html, body {
     margin: 0;
     height: 100%;
@@ -67,9 +93,7 @@ body {
 main {
     flex: 1;
 }
-/*.home-main {
-    background-color:thistle;
-}*/
+
 footer {
     padding:1rem;
 background: linear-gradient(to bottom, #db930f, #5bf0f0);
@@ -79,6 +103,10 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
 
 
 /*homepage code*/
+.home-main{
+        background-color: #D4F2E9;
+
+}
 .home-content {
     max-height:100vh;
     margin-bottom:auto;
@@ -93,6 +121,9 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
 .home-content h2 {
     padding-top:3rem;
     font-size:40px;
+    /*background-color:#D4962E;
+    max-width:fit-content;
+    border-radius: 15px;*/
 }
 .home-content p {
     max-width:75rem;
@@ -197,12 +228,12 @@ section h2 {
     padding-left:15rem;
 
 }
-.wrapper {
+.reswrapper {
     margin: 0 auto;
     max-width: 40rem;
     padding-bottom: 1rem;
 }
-.wrapper a {
+.reswrapper a {
     text-align:right;
     color:#450B51;
 }
@@ -211,5 +242,58 @@ section h2 {
 }
 
 /* Creative writing samples code */
+.cw-wrapper {
+    margin: 0 auto;
+    padding-top: 1rem;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:1.5rem;
+}
+
+.cw-main {
+    max-height: 100vh;
+}
+
+.cw-wrapper article {
+    border: 2px solid #5bf0f0;
+    padding: 2rem;
+    margin: .5rem;
+    margin-bottom: 1rem;
+    border-radius: .9rem;
+}
+.cw1 {
+    background-image: url("../../images/cw1.png");
+    background-size:contain;
+}
+.cw2 {
+    background-image: url("../../images/cw2.png");
+    background-size:contain;
+}
+.cw3 {
+    background-image: url("../../images/cw3.png");
+    background-size:contain;
+}
+.cw4 {
+    background-image: url("../../images/cw4.png");
+    background-size:contain;
+}
+.cw5 {
+    background-image: url("../../images/cw5.png");
+    background-size:cover;
+}
+
+.cw-wrapper h2 {
+    background-color: #D4962E;
+    border-radius: 15px;
+    max-width:fit-content;
+}
+
+.cw-wrapper p {
+    background-color:#F7F7F7;
+    border-radius: 15px;
+    max-width:fit-content;
+}
+
+/* technical writing code */
 
 
