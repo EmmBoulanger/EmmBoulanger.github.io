@@ -104,7 +104,8 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
 
 /*homepage code*/
 .home-main{
-        background-color: #D4F2E9;
+        background-image: url("../../images/home-background.jpeg");
+        background-size:cover;
 
 }
 .home-content {
@@ -119,20 +120,26 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     width:25%;
 }
 .home-content h2 {
-    padding-top:3rem;
+    /*padding-top:3rem;*/
     font-size:40px;
-    /*background-color:#D4962E;
+    background-color:#D4962E;
     max-width:fit-content;
-    border-radius: 15px;*/
+    border-radius: 15px;
+    margin-left:13rem;
 }
 .home-content p {
-    max-width:75rem;
+    max-width:30rem;
     margin-left: 7rem;
     margin-right:15rem;
+    margin-bottom:1rem;
     font-size:30px;
-    /*background-color:#E0E0E0;*/
+    background-color:white;
     border-radius: 15px;
-    
+}
+.home-content a{
+    margin-left:25rem;
+    background-color:white;
+    border-radius: 15px;
 }
 
 
@@ -231,7 +238,12 @@ section h2 {
 .reswrapper {
     margin: 0 auto;
     max-width: 40rem;
+    padding-top:1rem;
     padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border: 1px solid black;
+    border-radius: 10px;
 }
 .reswrapper a {
     text-align:right;
