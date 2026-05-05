@@ -1,1 +1,1 @@
-define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../Content/A-Introduction-Topics/Legal-aspects.htm'],s:['03'],p:[['03',13],['noticing',3]]});
+define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../Content/A-Introduction-Topics/Legal-aspects.htm'],s:['+','limit'],p:[['+',21],['can',12],['explain',11],['light',22],['provided',16],['then',12],['you',9]]});
