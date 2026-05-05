@@ -202,32 +202,32 @@
 
 	ul.off-canvas-list li a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list li.js-drilldown-back > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	#resultList .glossary .term a:hover
@@ -761,12 +761,12 @@
 
 	.off-canvas
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	.off-canvas ul ul
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list li a
@@ -1225,7 +1225,7 @@
 
 	.skip-to-content
 	{
-		color: #3b869f;
+		color: #454545;
 		background-color: #FFFFFF;
 	}
 }

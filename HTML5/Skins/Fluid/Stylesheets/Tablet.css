@@ -15,7 +15,7 @@
 	{
 		height: 100%;
 		overflow-x: hidden;
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	.off-canvas-content
@@ -158,7 +158,7 @@
 	{
 		font-size: 1em;
 		line-height: inherit;
-		border-bottom: solid 1px #3b869f;
+		border-bottom: solid 1px #454545;
 		color: #FFFFFF;
 	}
 
@@ -847,7 +847,7 @@
 
 	.off-canvas ul ul
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul > li > a
@@ -883,32 +883,32 @@
 	ul.off-canvas-list li a:hover
 	{
 		color: #A4AAAE;
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list ul ul ul ul > li > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list li.js-drilldown-back > a:hover
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	ul.off-canvas-list li.is-accordion-submenu-parent > a span.submenu-toggle:hover
@@ -1396,7 +1396,7 @@
 
 	.skip-to-content
 	{
-		color: #3b869f;
+		color: #454545;
 		background-color: #FFFFFF;
 	}
 }

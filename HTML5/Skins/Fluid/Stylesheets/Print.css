@@ -31,7 +31,7 @@
 	.sidenav-wrapper
 	{
 		display: none;
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	.sidenav-wrapper ul.menu
@@ -1125,7 +1125,7 @@
 
 	.sidenav-container ul ul
 	{
-		background-color: #3b869f;
+		background-color: #454545;
 	}
 
 	.sidenav-container
