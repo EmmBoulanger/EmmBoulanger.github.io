@@ -31,7 +31,7 @@
 	.sidenav-wrapper
 	{
 		display: none;
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	.sidenav-wrapper ul.menu
@@ -410,8 +410,8 @@
 
 	.title-bar-layout a.logo
 	{
-		background: transparent url('Images/Logo.png') no-repeat center center;
-		-pie-background: transparent url('Skins/Fluid/Stylesheets/Images/Logo.png') no-repeat center center;
+		background: transparent url('Images/madcap-logo-01.png') no-repeat center center;
+		-pie-background: transparent url('Skins/Fluid/Stylesheets/Images/madcap-logo-01.png') no-repeat center center;
 	}
 
 	.main-section > .outer-row
@@ -1125,7 +1125,7 @@
 
 	.sidenav-container ul ul
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	.sidenav-container

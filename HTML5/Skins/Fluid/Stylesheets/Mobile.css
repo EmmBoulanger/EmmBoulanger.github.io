@@ -11,10 +11,10 @@
 
 	.title-bar-layout a.logo
 	{
-		width: 229px;
-		height: 55px;
-		background: transparent url('Images/Logo.png') no-repeat center center;
-		-pie-background: transparent url('Skins/Fluid/Stylesheets/Images/Logo.png') no-repeat center center;
+		width: 153px;
+		height: 50px;
+		background: transparent url('Images/madcap-logo-01.png') no-repeat center center;
+		-pie-background: transparent url('Skins/Fluid/Stylesheets/Images/madcap-logo-01.png') no-repeat center center;
 	}
 
 	.search-bar .search-submit
@@ -202,32 +202,32 @@
 
 	ul.off-canvas-list li a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list ul > li > a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list ul ul > li > a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list ul ul ul > li > a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list ul ul ul ul > li > a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list li.js-drilldown-back > a:hover
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	#resultList .glossary .term a:hover
@@ -415,12 +415,12 @@
 
 	.title-bar-layout .logo-wrapper
 	{
-		min-height: 55px;
+		min-height: 50px;
 	}
 
 	.menu-icon-container
 	{
-		min-height: 55px;
+		min-height: 50px;
 	}
 
 	.off-canvas-wrapper-inner .main-section > .outer-row
@@ -761,12 +761,12 @@
 
 	.off-canvas
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	.off-canvas ul ul
 	{
-		background-color: #45494C;
+		background-color: #3b869f;
 	}
 
 	ul.off-canvas-list li a
@@ -1225,7 +1225,7 @@
 
 	.skip-to-content
 	{
-		color: #45494C;
+		color: #3b869f;
 		background-color: #FFFFFF;
 	}
 }

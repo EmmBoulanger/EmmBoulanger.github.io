@@ -433,11 +433,18 @@ a.glossaryTerm
 div.MCBreadcrumbsBox_0
 {
 	border-bottom-width: 0;
-	color: #45494C;
+	color: #3b869f;
 	border-bottom-style: solid;
 	border-bottom-color: black;
 	padding-bottom: 10px;
 	margin-bottom: 10px;
+}
+
+.xref
+{
+	font-weight: bold;
+	text-decoration: underline;
+	color: #076685;
 }
 
 .dropDown
@@ -450,7 +457,7 @@ div.MCBreadcrumbsBox_0
 {
 	cursor: hand;
 	text-decoration: none;
-	color: #45494C;
+	color: #3b869f;
 	font-size: 20pt;
 	font-weight: bold;
 	border-bottom: none;
@@ -460,7 +467,7 @@ div.MCBreadcrumbsBox_0
 {
 	cursor: hand;
 	text-decoration: none;
-	color: #45494C;
+	color: #3b869f;
 	font-size: 20pt;
 	font-weight: bold;
 	border-bottom: none;
