@@ -1,1 +1,1 @@
-define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../Content/A-Introduction-Topics/Legal-aspects.htm'],s:['+','limit'],p:[['+',21],['can',12],['explain',11],['light',22],['provided',16],['then',6],['you',7]]});
+define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../Content/A-Introduction-Topics/Legal-aspects.htm'],s:['+','lengthen'],p:[['+',21],['can',3],['example',22],['length',26],['progress',1],['thehenryford',13],['written',4]]});
