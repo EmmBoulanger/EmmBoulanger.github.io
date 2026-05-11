@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<MadCapLog Protocol="2" Description="MadCap Flare 2025 Generated HTML5.fltar" Date="2026-05-10T19:47:16.0637984-04:00">
+<MadCapLog Protocol="2" Description="MadCap Flare 2025 Generated HTML5.fltar" Date="2026-05-10T20:29:17.1568817-04:00">
     <Messages>Compiling target HTML5...
 Removing previously generated content...
 Loading skin info...
@@ -132,7 +132,7 @@ Generated Skins\Default\Stylesheets\Topic.micro-content.css
 Generated Default.htm
 Saving result set...
 Ignored Compiler Warnings: 10
-Output generated in 18 second(s).
+Output generated in 14 second(s).
 
 Done
 Saving log to "C:\Users\eboulanger\OneDrive - University of Massachusetts\Documents\My Projects\Flare Web Accessability 381 project\Output\eboulanger\HTML5\HTML5.mclog"
