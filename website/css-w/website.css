@@ -91,7 +91,6 @@ html, body {
     height: 100%;
 }
 body {
-    max-width: auto;
     margin:0;
 
     display:flex;
@@ -367,7 +366,6 @@ section h2 {
 .exercises-page ul{
     display: flex;
     justify-content:center;
-    align-items:left;
     padding: 10px;
     margin:0 auto;
     flex-wrap:wrap;
