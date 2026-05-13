@@ -1,6 +1,6 @@
 header {
 background: linear-gradient(to bottom, #5bf0f0, #db930f);    
-    color: white;
+    color: black;
     margin:0;
     max-height:100vh;
     text-align:center;
@@ -78,6 +78,13 @@ nav ul li.title {
   font-weight: 400;
   font-style: normal;
 }
+/*body text font*/
+
+.crimson-text-regular {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
 
 html, body {
     margin: 0;
@@ -114,13 +121,6 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     max-height:100vh;
     margin-bottom:auto;
 }
-.home-content img {
-    float:left;
-    padding:3rem;
-    margin-left: 7rem;
-    max-width:100%;
-    width:25%;
-}
 .home-content h2 {
     /*padding-top:3rem;*/
     font-size:40px;
@@ -128,22 +128,27 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     max-width:fit-content;
     border-radius: 15px;
     margin-left:13rem;
+    font-family: "Crimson Text", serif;
+
 }
 .home-content p {
     max-width:30rem;
-    margin-left: 7rem;
-    margin-right:15rem;
+    margin-left: 13rem;
+    /*margin-right:5rem;*/
     margin-bottom:1rem;
     font-size:30px;
     background-color:rgb(215, 244, 253);
     border-radius: 15px;
     padding: 1rem;
+    font-family: "Crimson Text", serif;
 }
 .home-content a{
-    margin-left:29.25rem;
+    margin-left:13rem;
     background-color:rgb(215, 244, 253);
     border-radius: 15px;
     padding:0.5rem;
+    font-family: "Crimson Text", serif;
+
 }
 
 /*biography page code*/
@@ -153,6 +158,7 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     /*border:2px solid orange;*/
     padding-top: 3rem;
     padding-bottom: 3rem;
+    background-color: azure;
 }
 .bio-content h2, .bio-content2 h2, .bio-content3 h2 {
     background-color:#D4962E;
@@ -164,8 +170,10 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     margin-right: 6rem;
     line-height: 1.75rem;
     font-size:20px;
-    background-color:#F7F7F7;
+    background-color:#C7FFFF;
     border-radius: 15px;
+    padding:1rem;
+    font-family: "Crimson Text", serif;
 }
 .bio-content img {
     grid-row:2/3;
@@ -173,7 +181,7 @@ background: linear-gradient(to bottom, #db930f, #5bf0f0);
     display:block;
     margin:auto;
     width:60%;  
-    border:0.5px solid black;
+    border:2px solid black;
     max-width:100%;
 }
 .bio-content section {
@@ -188,6 +196,7 @@ section h2 {
     /*border:2px solid red;*/
     padding-top: 3rem;
     padding-bottom: 3rem;
+    background-color: azure;
 }
 .bio-content2 section{
     grid-column:1/2;
@@ -198,8 +207,10 @@ section h2 {
     font-size:20px;
 }
 .bio-content2 p {
-    background-color:#F7F7F7;
+    background-color:#C7FFFF;
     border-radius: 15px;
+    padding:1rem;
+    font-family: "Crimson Text", serif;
 }
 .bio-content2 img {
     grid-row:1/2;
@@ -207,7 +218,7 @@ section h2 {
     display:block;
     margin:auto;
     width:70%; 
-    border:1px solid black; 
+    border:2px solid black; 
     max-width:100%;
 }
 .bio-content3 {
@@ -215,6 +226,7 @@ section h2 {
     grid-template-columns: 1fr 1fr;
     padding-top: 3rem;
     padding-bottom: 3rem;
+    background-color: azure;
 }
 .bio-content3 img {
     grid-row:1/2;
@@ -222,7 +234,7 @@ section h2 {
     display:block;
     margin:auto;
     width:60%;  
-    border:0.5px solid black;
+    border:2px solid black;
     max-width:100%;
 }
 .bio-content3 section {
@@ -232,15 +244,16 @@ section h2 {
     font-size:20px;
 }
 .bio-content3 p, .bio-content3 ul{
-    background-color:#F7F7F7;
+    background-color:#C7FFFF;
     border-radius: 15px;
+    font-family: "Crimson Text", serif;
+}
+.bio-content3 p{
+    padding:1rem;
+    font-family: "Crimson Text", serif;
 }
 
 /* resume page code */
-.resume-name h2 {
-    font-size:35px;
-    padding-left:15rem;
-}
 .reswrapper {
     margin: 0 auto;
     max-width: 45rem;
@@ -248,8 +261,6 @@ section h2 {
     padding-bottom: 1rem;
     padding-left: 1rem;
     padding-right: 1rem;
-    /*border: 1px solid black;*/
-    border-radius: 10px;
 }
 .resume-main {
     background-color:azure;
@@ -269,8 +280,7 @@ section h2 {
     display:grid;
     grid-template-columns: 1fr 1fr;
     gap:1.5rem;
-    /*background-image: url("../../images/group-band.png");
-    background-size: cover;*/
+    background-color:azure;
 }
 
 .cw-main {
@@ -286,6 +296,8 @@ section h2 {
 }
 .cw-wrapper article p {
     padding: 1rem;
+    font-family: "Crimson Text", serif;
+    font-size: 18px;
 }
 .cw1 {
     background-image: url("../../images/cw1.png");
@@ -322,42 +334,69 @@ section h2 {
     background-color:#F7F7F7;
     border-radius: 15px;
     max-width:fit-content;
+    font-family: "Crimson Text", serif;
 }
 
 /* technical writing code */
 .tw-wrapper {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color:azure;
 }
 .tw-wrapper article{
     padding:1rem;
+    margin:1rem;
+    border:0.5px solid black;
+    background-color:white;
+    border-radius: 5px;
 }
-
+.tw-wrapper img{
+    display:block;
+    border:solid 2px black;
+}
+.tw-wrapper article p{
+    font-family: "Crimson Text", serif;
+}
 /*HTML exercises code*/
+.exercise-main{
+    background-color:azure;
+}
+.exercises-page{
+    padding:2rem;
+}
 .exercises-page ul{
     display: flex;
-    justify-content: center;
+    justify-content:center;
+    align-items:left;
     padding: 10px;
-    margin:0;
+    margin:0 auto;
     flex-wrap:wrap;
+    font-family: "Crimson Text", serif;
+    font-size:25px;
 }
 .exercises-page li{
-    /*display: block;*/
-    padding:1rem;
+    /*padding:1rem;*/
     margin:1rem;
     background-color:#DEB373;
     border-radius:15px;
     max-width:max-content;
     list-style-type: none;
 }
-.exercises-page ul li a{
+.exercises-page li a{
     text-decoration: none;
     color:black;
+    display:block;
+    padding: 1rem;
 }
 .exercises-page a:hover{
-    display:block;
+    display:inline-block;
     visibility:visible;
     opacity:1;
     background-color: #D4962E;
     border-radius: 15px;
+    font-family: "Crimson Text", serif;
+    font-size:25px;
+}
+.exercises-page a:active{
+    background-color:#5bf0f0;
 }
